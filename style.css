@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header {
+    /* background: #000; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    /* background: #000; */
+
+}
+
+.header_section1 a img {
+    width: 1rem;
+    margin-right: 1rem;
+    margin-top: 0.2rem;
+}
+.header_section1 a:hover{
+    transform: scale(1.1);
+    transition: .3s;
+}
+
+.header_section1 div+img {
+    width: 4rem;
+    height: 4rem;
+}
+
+.header_section1 {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.nom_time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nom_time h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+
+}
+
+.nom_time p {
+    font-size: 12px;
+    color: rgb(52, 172, 52);
+}
+
+.header_section2 {
+    display: flex;
+    gap: 3rem;
+}
+
+.header_section2 div h1 {
+    font-size: 20px;
+}
+
+.header_section2 div p {
+    font-size: 16px;
+    color: rgb(99, 99, 99);
+}
+
+.header_section2 button {
+    background: #9065fd;
+    border: none;
+    width: 6rem;
+    height: 3rem;
+    color: white;
+    font-size: 14px;
+    border-radius: 1rem;
+}
+.header_section2 button:hover{
+    transform: scale(1.1);
+    transition: .3s;
+    background: #685189;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+    /* background: #000; */
+}
+
+main .etoile img {
+    width: 0.7rem;
+}
+
+.main_section1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.main_section1 h4{
+    color: rgb(165, 165, 165);
+}
+.conatct img {
+    width: 2rem;
+}
+.conatct div:hover {
+    transform: scale(1.2);
+    transition: .3s;
+}
+
+.conatct {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+}
+
+.conatct_child {
+    background: rgba(66, 155, 197, 0.162);
+    width: 5rem;
+    height: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 40%;
+    margin: 40px 0px;
+}
+
+.service img {
+    width: 2rem;
+}
+
+.service {
+    display: grid;
+    gap: 1rem;
+    grid-template-areas:
+        'h m'
+        's c'
+    ;
+    margin-bottom: 2rem;
+}
+
+.service div {
+
+    width: 9rem;
+    height: 9.5rem;
+    gap: .2rem;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 40px;
+    box-shadow: 0px 0px 5px 1px rgba(128, 128, 128, 0.128);
+}
+
+.service div:hover{
+    transform: scale(1.2);
+    transition: .3s;
+}
+
+
+.service div h4{
+    font-size: 20px;
+    font-weight: 700;
+}
+.service div p{
+    font-size: 11px;
+    color: rgb(123, 123, 123);
+}
+.service div img{
+    width: 3rem;
+}
+
+.hondi {
+    grid-area: h;
+}
+
+.microscope {
+    /* background: #000; */
+    grid-area: m;
+}
+
+.successful {
+    /* background: #000; */
+    grid-area: s;
+}
+
+.certifica {
+    /* background: #000; */
+    grid-area: c;
+}
+
+.service h4 {
+    font-size: 20px;
+
+}
+
+.service p {
+    font-size: 12px;
+
+}
+
+main button{
+    background: #8069e7;
+    color: white;
+    width:20rem;
+    height: 3rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 15px;
+}
+main button:hover{
+    transform: scale(1.1);
+    transition: .3s;
+    background: aqua;
+}
